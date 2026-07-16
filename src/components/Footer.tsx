@@ -32,7 +32,7 @@ export default function Footer() {
         <div className="flex items-center gap-1.5 text-gray-500 text-[10px] uppercase tracking-widest font-bold">
           <span>SOWING INNOVATION WITH</span>
           <Heart className="w-3.5 h-3.5 text-red-500 animate-pulse fill-red-500" />
-          <span>IN ERODE, INDIA</span>
+          <span>IN TIRUPPUR, INDIA</span>
         </div>
 
       </div>
