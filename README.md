@@ -1,20 +1,78 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌐 Gobinath Portfolio
 
-# Run and deploy your AI Studio app
+Welcome to my personal portfolio website! This portfolio showcases my skills, projects, education, certifications, and achievements as a Computer Science student.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/b3dd2806-1de2-436c-b250-66d9fe237c95
+Add your deployed portfolio link here:
 
-## Run Locally
+**Portfolio:** `https://your-portfolio-link`
 
-**Prerequisites:**  Node.js
+## 📌 About
 
+This portfolio was developed to present my professional profile, technical skills, and project experience in a modern and responsive interface.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ✨ Features
+
+* Responsive design for all devices
+* Professional UI/UX
+* About Me section
+* Skills section
+* Projects showcase
+* Education details
+* Certifications
+* Contact section
+* Smooth animations
+
+## 🛠️ Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript
+* Google AI Studio
+
+## 📂 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/GOBINATH3816/Gobinath-portfolio.git
+```
+
+Move into the project folder:
+
+```bash
+cd Gobinath-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+## 📁 Project Structure
+
+```
+├── src/
+├── public/
+├── assets/
+├── package.json
+└── README.md
+```
+
+## 👨‍💻 Author
+
+**Gobinath M**
+
+GitHub: https://github.com/GOBINATH3816
+
+## 📄 License
+
+This project is licensed under the MIT License.
