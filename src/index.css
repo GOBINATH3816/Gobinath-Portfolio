@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050505; /* editorial pitch black */
+    color: #e5e7eb; /* gray-200 */
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    background-color: #050505;
+  }
+}
+
+/* Custom typing cursor blink animation */
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.animate-blink {
+  animation: blink 0.8s step-end infinite;
+}
+
+/* Custom laser scan-line effect for the avatar card */
+@keyframes scan {
+  0% {
+    top: 0%;
+  }
+  50% {
+    top: 100%;
+  }
+  100% {
+    top: 0%;
+  }
+}
+
+.animate-scan {
+  animation: scan 4s linear infinite;
+}
+
+/* Smooth custom scrollbars for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505; /* pitch black */
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1); /* transparent thin line */
+  border-radius: 4px;
+  border: 2px solid #050505;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Styling override for browser print to generate clean resumes */
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+  
+  nav, footer, #scroll-down-prompt, #contact-form-container, #projects-filter-tabs, #projects-bottom-cta, .no-print {
+    display: none !important;
+  }
+
+  section {
+    page-break-inside: avoid;
+    padding: 12px 0 !important;
+    background: transparent !important;
+    border: none !important;
+  }
+
+  div, p, span, h1, h2, h3, h4, h5, h6, li {
+    color: #000000 !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  .bg-slate-950, .bg-slate-900, .bg-slate-950\/40, .bg-slate-900\/40, .bg-slate-950\/50, .bg-slate-900\/30 {
+    background: transparent !important;
+    border: none !important;
+  }
+
+  .border, .border-slate-800, .border-slate-800\/80, .border-slate-800\/60 {
+    border: none !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+  }
+}
