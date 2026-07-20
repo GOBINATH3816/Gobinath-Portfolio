@@ -58,11 +58,6 @@ export default function Hero() {
     }
   };
 
-  const handleDownloadResume = () => {
-    // Generate a beautiful, print-friendly, formatted resume from our data to save or print
-    window.print();
-  };
-
   return (
     <section
       id="home"
@@ -158,15 +153,16 @@ export default function Hero() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </button>
 
-              <button
-                onClick={handleDownloadResume}
+              <a
+                href={personalInfo.resumeUrl}
+                download
                 className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-white hover:bg-white/10 text-gray-200 hover:text-white font-medium text-sm transition-all duration-300 flex items-center justify-center gap-2 hover:-translate-y-0.5"
-                title="Saves this premium interactive site as a clean, recruiter-friendly PDF resume"
+                title="Download Gobinath's resume"
                 id="hero-btn-resume"
               >
                 <Download className="w-4 h-4" />
-                Print / Save Resume
-              </button>
+                Download Resume
+              </a>
 
               <button
                 onClick={() => scrollToSection('#contact')}
@@ -214,11 +210,12 @@ export default function Hero() {
 
                 {/* Animated Inner Core */}
                 <div className="relative w-36 h-36 rounded-full bg-[#050505] flex items-center justify-center border-4 border-white/5 group-hover:border-cyan-500/40 transition-all duration-500 overflow-hidden shadow-inner">
-                  <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 via-indigo-500/5 to-purple-500/10 animate-[pulse_3s_infinite]" />
-                  <span className="text-5xl font-sans font-black tracking-tighter bg-gradient-to-r from-cyan-400 to-indigo-400 text-transparent bg-clip-text select-none">
-                    GM
-                  </span>
-                  {/* Digital scan line */}
+                    <img
+                      src={personalInfo.avatarUrl}
+                      alt={`${personalInfo.fullName} portrait`}
+                      className="w-full h-full object-cover rounded-full"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 via-indigo-500/5 to-purple-500/10 opacity-90 animate-[pulse_3s_infinite]" />
                   <div className="absolute left-0 top-0 w-full h-0.5 bg-cyan-500/30 shadow-[0_0_10px_rgba(6,182,212,0.5)] animate-[scan_4s_linear_infinite]" />
                 </div>
 

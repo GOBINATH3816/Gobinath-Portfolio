@@ -22,7 +22,7 @@ function TimelineNode({ item, index }: { item: ExperienceItem; index: number; ke
   const nodeRef = useRef<HTMLDivElement>(null);
   const inView = useInView(nodeRef, { once: true, margin: '-100px 0px' });
   const ExpIcon = getExpIcon(item.type);
-  const isEven = index % 2 === 0;
+  const isLeft = index % 2 !== 0;
 
   return (
     <div
@@ -43,9 +43,9 @@ function TimelineNode({ item, index }: { item: ExperienceItem; index: number; ke
       </div>
 
       {/* Left Column / Card Slot (Desktop only: displays item on one side, empty space on the other) */}
-      <div className={`w-full md:w-[45%] pl-16 md:pl-0 ${isEven ? 'md:text-right md:order-1' : 'md:order-2 md:opacity-0 pointer-events-none hidden md:block'}`}>
-        {!isEven && <div className="h-full" />}
-        {isEven && (
+      <div className={`w-full md:w-[45%] pl-16 md:pl-0 ${isLeft ? 'md:text-right md:order-1' : 'md:order-2 md:opacity-0 pointer-events-none hidden md:block'}`}>
+        {!isLeft && <div className="h-full" />}
+        {isLeft && (
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -79,8 +79,8 @@ function TimelineNode({ item, index }: { item: ExperienceItem; index: number; ke
       </div>
 
       {/* Right Column / Card Slot */}
-      <div className={`w-full md:w-[45%] pl-16 md:pl-0 ${!isEven ? 'md:order-1' : 'md:order-2'}`}>
-        {!isEven && (
+      <div className={`w-full md:w-[45%] pl-16 md:pl-0 ${!isLeft ? 'md:order-1' : 'md:order-2'}`}>
+        {!isLeft && (
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}

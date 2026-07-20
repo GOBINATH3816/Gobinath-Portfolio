@@ -24,7 +24,7 @@ export default function Footer() {
             GOBINATH M.
           </a>
           <p className="text-gray-500 font-sans text-[10px] mt-1 uppercase tracking-widest font-bold">
-            © {currentYear} All Rights Reserved. Built with React & Tailwind CSS.
+            © {currentYear} All Rights Reserved.
           </p>
         </div>
 

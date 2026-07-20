@@ -9,7 +9,9 @@ export const personalInfo = {
   location: 'Tiruppur, Tamil Nadu, India',
   github: 'https://github.com/GOBINATH3816',
   linkedin: 'https://www.linkedin.com/in/gobinath-m-764b652a2/',
-  resumeUrl: '#', // Handled via mock/modal or print trigger
+  leetcode: 'https://leetcode.com/u/gobinath_2001/',
+  resumeUrl: '/resume/GOBINATH_NEC-CSE.docx',
+  avatarUrl: '/GOBI COAT PP.png',
   summary: 'Motivated Computer Science and Engineering student with deep interest in Web Development, Data Science, and Machine Learning. Eager to leverage technical expertise to build responsive applications and intelligent models, contributing to pioneering projects while expanding professional skills.',
   objective: 'To obtain a challenging position in a progressive organization where I can utilize my technical skills in web development, machine learning, and data analytics to deliver high-quality solutions, while continuously learning and evolving as a professional.',
 };

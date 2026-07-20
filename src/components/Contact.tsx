@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence, useInView } from 'motion/react';
-import { Mail, Phone, MapPin, Send, CheckCircle2, AlertCircle, Copy, Check, Github, Linkedin } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, CheckCircle2, AlertCircle, Copy, Check, Github, Linkedin, Code2 } from 'lucide-react';
 import { personalInfo } from '../data';
 
 export default function Contact() {
@@ -196,12 +196,12 @@ export default function Contact() {
             {/* Social Channels Card */}
             <div className="bg-white/5 border border-white/10 p-5 rounded-xl space-y-4">
               <span className="text-[9px] font-mono uppercase text-gray-500 font-bold block tracking-wider">Professional Networks</span>
-              <div className="flex gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <a
                   href={personalInfo.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2.5 rounded-xl bg-[#050505] border border-white/10 hover:border-cyan-500/30 text-gray-300 hover:text-white transition-all flex items-center gap-2 text-xs font-bold uppercase tracking-wider font-sans w-1/2 justify-center"
+                  className="px-4 py-2.5 rounded-xl bg-[#050505] border border-white/10 hover:border-cyan-500/30 text-gray-300 hover:text-white transition-all flex items-center gap-2 text-xs font-bold uppercase tracking-wider font-sans justify-center"
                 >
                   <Linkedin className="w-4 h-4 text-[#0A66C2]" />
                   LinkedIn
@@ -210,10 +210,19 @@ export default function Contact() {
                   href={personalInfo.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2.5 rounded-xl bg-[#050505] border border-white/10 hover:border-cyan-500/30 text-gray-300 hover:text-white transition-all flex items-center gap-2 text-xs font-bold uppercase tracking-wider font-sans w-1/2 justify-center"
+                  className="px-4 py-2.5 rounded-xl bg-[#050505] border border-white/10 hover:border-cyan-500/30 text-gray-300 hover:text-white transition-all flex items-center gap-2 text-xs font-bold uppercase tracking-wider font-sans justify-center"
                 >
                   <Github className="w-4 h-4 text-white" />
                   GitHub
+                </a>
+                <a
+                  href={personalInfo.leetcode}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-2.5 rounded-xl bg-[#050505] border border-white/10 hover:border-cyan-500/30 text-gray-300 hover:text-white transition-all flex items-center gap-2 text-xs font-bold uppercase tracking-wider font-sans justify-center"
+                >
+                  <Code2 className="w-4 h-4 text-[#F89F1B]" />
+                  LeetCode
                 </a>
               </div>
             </div>
