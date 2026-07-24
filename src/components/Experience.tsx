@@ -22,7 +22,7 @@ function TimelineNode({ item, index }: { item: ExperienceItem; index: number; ke
   const nodeRef = useRef<HTMLDivElement>(null);
   const inView = useInView(nodeRef, { once: true, margin: '-100px 0px' });
   const ExpIcon = getExpIcon(item.type);
-  const isLeft = index % 2 !== 0;
+  const isLeft = index % 2 === 0;
 
   return (
     <div
