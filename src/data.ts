@@ -89,13 +89,13 @@ export const experienceList: ExperienceItem[] = [
 export const projectsList: Project[] = [
   {
     id: 'proj-smart-garbage',
-    title: 'Smart Garbage Classifier',
+    title: 'Gym Management System',
     description: 'An automated computer vision model using YOLOv8 to detect, localize, and classify different types of waste materials in real-time, supporting ecological recycling.',
     longDescription: 'This project focuses on resolving community recycling errors by utilizing YOLOv8 computer vision. The model takes real-time camera feeds and identifies whether waste is organic, recyclable, plastic, or hazardous. It achieves high bounding box precision and is designed to integrate with automated waste disposal sorting chutes.',
     technologies: ['Python', 'YOLOv8', 'OpenCV', 'PyTorch', 'Ultralytics'],
     category: 'ml',
     githubUrl: 'https://github.com/GOBINATH3816',
-    image: 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'proj-spam-detection',
